@@ -36,16 +36,16 @@ keywords:
 
 ## Practice Notes
 
-| 문제셋 | 문항 수 | 링크 |
-|--------|---------|------|
-| Basics | 8문제 | [[Basics Practice]] |
-| OOP Modeling | 8문제 | [[OOP Modeling Practice]] |
-| Functions and Collections | 8문제 | [[Functions and Collections Practice]] |
-| Pattern Matching | 8문제 | [[Pattern Matching Practice]] |
-| Type System | 8문제 | [[Type System Practice]] |
-| Scala 3 Context | 8문제 | [[Scala 3 Context Practice]] |
-| Effects and Concurrency | 8문제 | [[Effects and Concurrency Practice]] |
-| Style and Tooling | 8문제 | [[Style and Tooling Practice]] |
+| 문제셋                       | 문항 수 | 링크                                     |
+| ------------------------- | ---- | -------------------------------------- |
+| Basics                    | 8문제  | [[Basics Practice]]                    |
+| OOP Modeling              | 8문제  | [[OOP Modeling Practice]]              |
+| Functions and Collections | 8문제  | [[Functions and Collections Practice]] |
+| Pattern Matching          | 8문제  | [[Pattern Matching Practice]]          |
+| Type System               | 8문제  | [[Type System Practice]]               |
+| Scala 3 Context           | 8문제  | [[Scala 3 Context Practice]]           |
+| Effects and Concurrency   | 8문제  | [[Effects and Concurrency Practice]]   |
+| Style and Tooling         | 8문제  | [[Style and Tooling Practice]]         |
 
 ## Study Tools
 
